@@ -1,0 +1,106 @@
+// fayl nomi: js_misollar.js
+
+// 1–25: JavaScript o'zgaruvchilar va ma'lumot turlari misollari
+
+let ism = "Phenix";
+console.log(ism);
+console.log(typeof ism);
+
+let yosh = 20;
+console.log(yosh);
+yosh += 5;
+console.log(yosh);
+console.log(typeof yosh);
+
+const PI = 3.14;
+console.log(PI);
+console.log(typeof PI);
+
+let a = 5, b = 7;
+console.log(a + b);
+
+let matn = "Hello";
+let son = 42;
+let haqiqat = true;
+let aniqlanmagan;
+let hechNarsa = null;
+
+console.log(typeof matn);
+console.log(typeof son);
+console.log(typeof haqiqat);
+console.log(typeof aniqlanmagan);
+console.log(typeof hechNarsa);
+
+var ismVar = "Ali";
+ismVar = "Vali";
+console.log(ismVar);
+
+let tugilganYil = 2000;
+let yosh2025 = 2025 - tugilganYil;
+console.log(yosh2025);
+
+let ism2 = "Phenix", familiya = "Shadow";
+let toliqIsm = ism2 + " " + familiya;
+console.log(toliqIsm);
+
+console.log(`Salom, men ${ism2}man, yoshim ${yosh2025}`);
+
+let nomaLum;
+console.log(nomaLum);
+
+let hechNarsa2 = null;
+console.log(hechNarsa2);
+
+let ism3 = "Phenix";
+let yosh3 = 25;
+let talabami = true;
+
+console.log(typeof ism3);
+console.log(typeof yosh3);
+console.log(typeof talabami);
+
+let matn2 = "JavaScript";
+console.log(matn2.length);
+
+let matnSon = "25";
+console.log(Number(matnSon));
+
+let son2 = 100;
+console.log(String(son2));
+
+let qiymat = 10;
+let natija = qiymat * 3;
+console.log(natija);
+
+let hello = "Hello ";
+let world = "World!";
+console.log(hello + world);
+
+let rang = "qizil";
+rang = "ko'k";
+console.log(rang);
+
+let ism4 = "Phenix", familiya2 = "Shadow", yosh4 = 25;
+console.log(`Ism: ${ism4}, Familiya: ${familiya2}, Yosh: ${yosh4}`);
+
+let haqiqat2 = true;
+let yolgon = false;
+console.log(haqiqat2, yolgon);
+
+console.log(typeof null);
+console.log(typeof undefined);
+
+let matn3 = 'Men "JS" ni o\'rganayapman';
+console.log(matn3);
+
+let son3 = 10;
+son3++;
+console.log(son3);
+
+let ism5 = "Phenix", yosh5 = 25, kasb = "Dasturchi";
+console.log(`Ism: ${ism5}, Yosh: ${yosh5}, Kasb: ${kasb}`);
+
+let tugilganYil2 = 2000;
+let hozirgiYil = 2025;
+let yosh6 = hozirgiYil - tugilganYil2;
+console.log(`Sizning yoshingiz: ${yosh6}`);
